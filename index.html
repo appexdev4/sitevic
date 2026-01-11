@@ -1,0 +1,1039 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Site de campagne - Le pays se transforme">
+    <title>Campagne - Le Pays se Transforme</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@600;700;800&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Navigation Sticky -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <!-- Logo à gauche -->
+                <div class="logo">
+                    <a href="#home">
+                        <span class="logo-name">DSN</span>
+                    </a>
+                </div>
+                
+                <!-- Menu au centre -->
+                <ul class="nav-menu" id="navMenu">
+                    <li>
+                        <a href="#home" class="nav-link">Accueil</a>
+                    </li>
+                    <li>
+                        <a href="#candidat" class="nav-link">Leader</a>
+                    </li>
+                    <li>
+                        <a href="#bilan" class="nav-link">Bilan</a>
+                    </li>
+                    <li>
+                        <a href="#vision" class="nav-link">Vision</a>
+                    </li>
+                    <li>
+                        <a href="#actualite" class="nav-link">Actus</a>
+                    </li>
+                    <li>
+                        <a href="#engagement" class="nav-link">Agir</a>
+                    </li>
+                </ul>
+                
+                <!-- Bouton CTA à droite (icône) -->
+                <a href="#inscription" class="nav-cta-icon" aria-label="Je soutiens" title="Je soutiens">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                    </svg>
+                </a>
+                
+                <!-- Menu Hamburger (mobile) -->
+                <button class="hamburger" id="hamburger" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Bottom Navigation Bar (Mobile) -->
+    <nav class="bottom-nav" id="bottomNav">
+        <a href="#home" class="bottom-nav-item active">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                <polyline points="9 22 9 12 15 12 15 22"></polyline>
+            </svg>
+            <span>Accueil</span>
+        </a>
+        <a href="#bilan" class="bottom-nav-item">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+                <polyline points="10 9 9 9 8 9"></polyline>
+            </svg>
+            <span>Bilan</span>
+        </a>
+        <a href="#vision" class="bottom-nav-item">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                <circle cx="12" cy="12" r="3"></circle>
+            </svg>
+            <span>Vision</span>
+        </a>
+        <a href="#actualite" class="bottom-nav-item">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+            </svg>
+            <span>Direct</span>
+        </a>
+        <a href="#inscription" class="bottom-nav-item">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+            </svg>
+            <span>Agir</span>
+        </a>
+    </nav>
+
+    <!-- Hero Header - Image Statique -->
+    <section id="home" class="hero">
+        <div class="hero-image">
+            <img src="Assets/DSN.jpeg" alt="Président en action">
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content fade-in">
+                <h1 class="hero-title">POUR UN CONGO <span class="typing-wrapper"><span id="typing-text" class="typing-text">FORT</span></span></h1>
+                <p class="hero-subtitle">Poursuivre le développement, ensemble.</p>
+                <div class="hero-actions">
+                    <a href="#candidat" class="btn btn-primary btn-large">LE CANDIDAT</a>
+                    <a href="#bilan" class="btn btn-secondary btn-large">LE BILAN</a>
+                    <a href="#engagement" class="btn btn-cta btn-large">S'ENGAGER</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Le Candidat -->
+    <section id="candidat" class="section section-candidat">
+        <div class="container">
+            <div class="candidat-content fade-in">
+                <div class="candidat-image-wrapper">
+                    <div class="candidat-image">
+                        <img src="Assets/DSN1.jpeg" alt="Le candidat">
+                    </div>
+                </div>
+                
+                <div class="candidat-text">
+                    <h2 class="candidat-name">
+                        <span class="candidat-name-part1">Bâtissons</span> <span class="candidat-name-part2">L'avenir</span>
+                    </h2>
+                    <blockquote class="candidat-quote">
+                        Le développement de notre nation passe par des actes concrets et mesurables. Chaque route, chaque école, chaque hôpital est une promesse tenue au peuple congolais.
+                    </blockquote>
+                    
+                    <div class="candidat-stats">
+                        <div class="candidat-stat-bubble">
+                            <div class="stat-number">40+</div>
+                            <div class="stat-label">Années de leadership</div>
+                        </div>
+                        <div class="candidat-stat-bubble">
+                            <div class="stat-number">460+</div>
+                            <div class="stat-label">Projets réalisés</div>
+                    </div>
+                        <div class="candidat-stat-bubble">
+                            <div class="stat-number">5M+</div>
+                            <div class="stat-label">Personnes touchées</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Le Bilan du Mandat (SECTION CLÉ) -->
+    <section id="bilan" class="section section-alt">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2 class="section-title">Bilan du mandat</h2>
+                <p class="section-period">2021-2026</p>
+                <p class="section-subtitle">Voici ce qui a été fait, voici ce qui reste à faire</p>
+            </div>
+            
+            <!-- Thèmes du Bilan -->
+            <div class="bilan-themes fade-in">
+                <!-- Économie -->
+                <div class="bilan-theme-card">
+                    <div class="bilan-theme-image">
+                        <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600&h=400&fit=crop&q=80" alt="Économie">
+                        <div class="bilan-theme-overlay">
+                            <div class="bilan-theme-header">
+                                <div class="bilan-theme-icon">
+                                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <line x1="12" y1="1" x2="12" y2="23"></line>
+                                        <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                            </svg>
+                                </div>
+                                <h3 class="bilan-theme-title">Économie</h3>
+                            </div>
+                            <div class="bilan-stats">
+                                <div class="bilan-stat">
+                                    <div class="bilan-stat-number">+15%</div>
+                                    <div class="bilan-stat-label">Croissance du PIB</div>
+                                </div>
+                                <div class="bilan-stat">
+                                    <div class="bilan-stat-number">500+</div>
+                                    <div class="bilan-stat-label">Projets réalisés</div>
+                                </div>
+                                <div class="bilan-stat">
+                                    <div class="bilan-stat-number">50K+</div>
+                                    <div class="bilan-stat-label">Emplois créés</div>
+                                </div>
+                            </div>
+                            <p class="bilan-theme-text">Croissance soutenue et création de milliers d'emplois.</p>
+                        </div>
+                        <div class="bilan-theme-footer">
+                            <h3 class="bilan-theme-footer-title">Économie</h3>
+                            <p class="bilan-theme-footer-desc">Stabilisation économique et diversification des secteurs</p>
+                        </div>
+                    </div>
+                    </div>
+                    
+                <!-- Infrastructures -->
+                <div class="bilan-theme-card">
+                    <div class="bilan-theme-image">
+                        <img src="https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=600&h=400&fit=crop&q=80" alt="Infrastructures">
+                        <div class="bilan-theme-overlay">
+                            <div class="bilan-theme-header">
+                                <div class="bilan-theme-icon">
+                                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                                        <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                            </svg>
+                                </div>
+                                <h3 class="bilan-theme-title">Infrastructures</h3>
+                            </div>
+                            <div class="bilan-stats">
+                                <div class="bilan-stat">
+                                    <div class="bilan-stat-number">2,500 km</div>
+                                    <div class="bilan-stat-label">Routes réhabilitées</div>
+                                </div>
+                                <div class="bilan-stat">
+                                    <div class="bilan-stat-number">45</div>
+                                    <div class="bilan-stat-label">Ponts construits</div>
+                                </div>
+                                <div class="bilan-stat">
+                                    <div class="bilan-stat-number">12</div>
+                                    <div class="bilan-stat-label">Aéroports modernisés</div>
+                                </div>
+                            </div>
+                            <p class="bilan-theme-text">Réseau routier étendu et aéroports modernisés.</p>
+                        </div>
+                        <div class="bilan-theme-footer">
+                            <h3 class="bilan-theme-footer-title">Infrastructures</h3>
+                            <p class="bilan-theme-footer-desc">Modernisation des infrastructures de transport et d'énergie</p>
+                        </div>
+                    </div>
+                    </div>
+                    
+                <!-- Éducation -->
+                <div class="bilan-theme-card">
+                    <div class="bilan-theme-image">
+                        <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=600&h=400&fit=crop&q=80" alt="Éducation">
+                        <div class="bilan-theme-overlay">
+                            <div class="bilan-theme-header">
+                                <div class="bilan-theme-icon">
+                                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M4 19.5A2.5 2.5 0 0 0 6.5 17H20"></path>
+                                        <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                            </svg>
+                                </div>
+                                <h3 class="bilan-theme-title">Éducation</h3>
+                            </div>
+                            <div class="bilan-stats">
+                                <div class="bilan-stat">
+                                    <div class="bilan-stat-number">250</div>
+                                    <div class="bilan-stat-label">Écoles construites</div>
+                                </div>
+                                <div class="bilan-stat">
+                                    <div class="bilan-stat-number">85%</div>
+                                    <div class="bilan-stat-label">Taux de scolarisation</div>
+                                </div>
+                                <div class="bilan-stat">
+                                    <div class="bilan-stat-number">15K</div>
+                                    <div class="bilan-stat-label">Bourses attribuées</div>
+                                </div>
+                            </div>
+                            <p class="bilan-theme-text">250 écoles construites et 15 000 bourses attribuées.</p>
+                        </div>
+                        <div class="bilan-theme-footer">
+                            <h3 class="bilan-theme-footer-title">Éducation</h3>
+                            <p class="bilan-theme-footer-desc">Investissement massif dans l'éducation et la formation</p>
+                        </div>
+                    </div>
+                </div>
+                    
+                <!-- Santé -->
+                <div class="bilan-theme-card">
+                    <div class="bilan-theme-image">
+                        <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=600&h=400&fit=crop&q=80" alt="Santé">
+                        <div class="bilan-theme-overlay">
+                            <div class="bilan-theme-header">
+                                <div class="bilan-theme-icon">
+                                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                        <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                                    </svg>
+                                </div>
+                                <h3 class="bilan-theme-title">Santé</h3>
+                            </div>
+                            <div class="bilan-stats">
+                                <div class="bilan-stat">
+                                    <div class="bilan-stat-number">35</div>
+                                    <div class="bilan-stat-label">Hôpitaux modernisés</div>
+                                </div>
+                                <div class="bilan-stat">
+                                    <div class="bilan-stat-number">120</div>
+                                    <div class="bilan-stat-label">Centres de santé</div>
+                                </div>
+                                <div class="bilan-stat">
+                                    <div class="bilan-stat-number">2.5M</div>
+                                    <div class="bilan-stat-label">Personnes soignées</div>
+            </div>
+        </div>
+                            <p class="bilan-theme-text">2,5 millions de personnes soignées dans tout le pays.</p>
+                        </div>
+                        <div class="bilan-theme-footer">
+                            <h3 class="bilan-theme-footer-title">Santé</h3>
+                            <p class="bilan-theme-footer-desc">Amélioration de l'accès aux soins de santé pour tous</p>
+            </div>
+                    </div>
+                </div>
+                
+                <!-- Sécurité / Stabilité -->
+                <div class="bilan-theme-card">
+                    <div class="bilan-theme-image">
+                        <img src="https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?w=600&h=400&fit=crop&q=80" alt="Sécurité">
+                        <div class="bilan-theme-overlay">
+                            <div class="bilan-theme-header">
+                                <div class="bilan-theme-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                                        <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                        </svg>
+                    </div>
+                                <h3 class="bilan-theme-title">Sécurité & Stabilité</h3>
+                            </div>
+                            <div class="bilan-stats">
+                                <div class="bilan-stat">
+                                    <div class="bilan-stat-number">-60%</div>
+                                    <div class="bilan-stat-label">Insécurité</div>
+                                </div>
+                                <div class="bilan-stat">
+                                    <div class="bilan-stat-number">100%</div>
+                                    <div class="bilan-stat-label">Territoire sécurisé</div>
+                </div>
+                                <div class="bilan-stat">
+                                    <div class="bilan-stat-number">0</div>
+                                    <div class="bilan-stat-label">Conflits majeurs</div>
+            </div>
+        </div>
+                            <p class="bilan-theme-text">Réduction de 60% de l'insécurité sur tout le territoire.</p>
+                        </div>
+                        <div class="bilan-theme-footer">
+                            <h3 class="bilan-theme-footer-title">Sécurité & Stabilité</h3>
+                            <p class="bilan-theme-footer-desc">Maintien de la paix et de la stabilité sur tout le territoire</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Diplomatie -->
+                <div class="bilan-theme-card">
+                    <div class="bilan-theme-image">
+                        <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?w=600&h=400&fit=crop&q=80" alt="Diplomatie">
+                        <div class="bilan-theme-overlay">
+                            <div class="bilan-theme-header">
+                                <div class="bilan-theme-icon">
+                                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <circle cx="12" cy="12" r="10"></circle>
+                                        <line x1="12" y1="1" x2="12" y2="23"></line>
+                                        <line x1="23" y1="12" x2="1" y2="12"></line>
+                                    </svg>
+                                </div>
+                                <h3 class="bilan-theme-title">Diplomatie</h3>
+                            </div>
+                            <div class="bilan-stats">
+                                <div class="bilan-stat">
+                                    <div class="bilan-stat-number">45</div>
+                                    <div class="bilan-stat-label">Accords signés</div>
+                                </div>
+                                <div class="bilan-stat">
+                                    <div class="bilan-stat-number">12</div>
+                                    <div class="bilan-stat-label">Partenariats stratégiques</div>
+                                </div>
+                                <div class="bilan-stat">
+                                    <div class="bilan-stat-number">3</div>
+                                    <div class="bilan-stat-label">Organisations régionales</div>
+                                </div>
+                            </div>
+                            <p class="bilan-theme-text">45 accords signés et 12 partenariats stratégiques.</p>
+                        </div>
+                        <div class="bilan-theme-footer">
+                            <h3 class="bilan-theme-footer-title">Diplomatie</h3>
+                            <p class="bilan-theme-footer-desc">Renforcement de la position du Congo sur la scène internationale</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Carte Interactive des Réalisations -->
+            <div class="map-container fade-in" style="margin-top: var(--spacing-xxl);">
+                <div class="section-header">
+                    <h2 class="section-title">Nos Réalisations sur la Carte</h2>
+                    <p class="section-subtitle">Cliquez sur les marqueurs pour découvrir nos réalisations à travers la République du Congo</p>
+                </div>
+                
+                <div class="svg-map-wrapper">
+                    <svg id="congoMap" class="svg-map" viewBox="0 0 1000 800" xmlns="http://www.w3.org/2000/svg">
+                        <!-- La carte sera générée ici par JavaScript -->
+                    </svg>
+                    
+                    <!-- Popup de réalisation -->
+                    <div class="map-popup" id="mapPopup">
+                        <button class="map-popup-close" id="mapPopupClose" aria-label="Fermer">×</button>
+                        <div class="map-popup-content">
+                            <div class="map-popup-image">
+                                <img id="popupImage" src="" alt="Réalisation">
+                            </div>
+                            <div class="map-popup-text">
+                                <h4 class="map-popup-title">
+                                    <svg class="map-popup-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                        <polyline points="14 2 14 8 20 8"></polyline>
+                                        <line x1="16" y1="13" x2="8" y2="13"></line>
+                                        <line x1="16" y1="17" x2="8" y2="17"></line>
+                                    </svg>
+                                    <span id="popupTitle"></span>
+                                </h4>
+                                <p class="map-popup-description">
+                                    <svg class="map-popup-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                        <polyline points="14 2 14 8 20 8"></polyline>
+                                        <line x1="16" y1="13" x2="8" y2="13"></line>
+                                        <line x1="16" y1="17" x2="8" y2="17"></line>
+                                    </svg>
+                                    <span id="popupDescription"></span>
+                                </p>
+                                <div class="map-popup-location">
+                                    <svg class="map-popup-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                        <circle cx="12" cy="10" r="3"></circle>
+                                    </svg>
+                                    <span id="popupLocation"></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Bouton Voir plus de projets -->
+                <div class="projets-cta fade-in">
+                    <a href="projets.html" class="btn btn-primary btn-large">Voir plus de projets</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Vision pour le prochain mandat -->
+    <section id="vision" class="section section-alt">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2 class="section-title">Vision 2026-2031</h2>
+                <p class="section-subtitle">Une continuité logique avec le mandat précédent</p>
+            </div>
+            
+            <!-- Carousel Vision -->
+            <div class="vision-carousel-wrapper fade-in">
+                <div class="vision-carousel" id="visionCarousel">
+                    <div class="vision-carousel-track" id="visionCarouselTrack">
+                        <div class="vision-axis-card">
+                            <div class="vision-axis-icon">
+                                <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+                                </svg>
+                            </div>
+                            <h3 class="vision-axis-title">Accélération de l'Industrialisation</h3>
+                            <p class="vision-axis-text">Créer 100,000 nouveaux emplois industriels d'ici 2031. Développer 5 zones industrielles spécialisées.</p>
+                            <ul class="vision-axis-goals">
+                                <li>Objectif mesurable : +25% de la part de l'industrie dans le PIB</li>
+                                <li>Investissement : 2 milliards USD sur 5 ans</li>
+                                <li>Bénéficiaires : 50,000 jeunes formés</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="vision-axis-card">
+                            <div class="vision-axis-icon">
+                                <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                    <circle cx="9" cy="7" r="4"></circle>
+                                    <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                    <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                                </svg>
+                            </div>
+                            <h3 class="vision-axis-title">Emploi des Jeunes</h3>
+                            <p class="vision-axis-text">Programme national d'insertion professionnelle pour 200,000 jeunes. Formation et accompagnement vers l'emploi.</p>
+                            <ul class="vision-axis-goals">
+                                <li>Objectif mesurable : 200,000 emplois créés pour les 18-35 ans</li>
+                                <li>Formation : 50 centres de formation professionnelle</li>
+                                <li>Bénéficiaires : 80% de taux d'insertion</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="vision-axis-card">
+                            <div class="vision-axis-icon">
+                                <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                                    <line x1="8" y1="21" x2="16" y2="21"></line>
+                                    <line x1="12" y1="17" x2="12" y2="21"></line>
+                                </svg>
+                            </div>
+                            <h3 class="vision-axis-title">Transformation Numérique</h3>
+                            <p class="vision-axis-text">Congo numérique : connecter 80% de la population. Administration en ligne et services digitaux.</p>
+                            <ul class="vision-axis-goals">
+                                <li>Objectif mesurable : 80% de couverture internet haut débit</li>
+                                <li>Infrastructure : 5,000 km de fibre optique</li>
+                                <li>Bénéficiaires : 4 millions de citoyens connectés</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="vision-axis-card">
+                            <div class="vision-axis-icon">
+                                <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <line x1="12" y1="1" x2="12" y2="23"></line>
+                                    <line x1="23" y1="12" x2="1" y2="12"></line>
+                                </svg>
+                            </div>
+                            <h3 class="vision-axis-title">Souveraineté Économique</h3>
+                            <p class="vision-axis-text">Réduire la dépendance aux importations. Développer l'agriculture et l'agro-industrie locale.</p>
+                            <ul class="vision-axis-goals">
+                                <li>Objectif mesurable : 60% d'autosuffisance alimentaire</li>
+                                <li>Investissement : 1.5 milliard USD dans l'agriculture</li>
+                                <li>Bénéficiaires : 300,000 agriculteurs formés</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="vision-axis-card">
+                            <div class="vision-axis-icon">
+                                <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                            </div>
+                            <h3 class="vision-axis-title">Développement Local</h3>
+                            <p class="vision-axis-text">Décentralisation renforcée. Chaque département développe ses atouts spécifiques.</p>
+                            <ul class="vision-axis-goals">
+                                <li>Objectif mesurable : 12 départements autonomes</li>
+                                <li>Budget : 30% du budget national décentralisé</li>
+                                <li>Bénéficiaires : Tous les départements</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Boutons de navigation -->
+                <button class="vision-carousel-btn vision-carousel-prev" id="visionCarouselPrev" aria-label="Précédent">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="15 18 9 12 15 6"></polyline>
+                    </svg>
+                </button>
+                <button class="vision-carousel-btn vision-carousel-next" id="visionCarouselNext" aria-label="Suivant">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="9 18 15 12 9 6"></polyline>
+                    </svg>
+                </button>
+                
+                <!-- Indicateurs -->
+                <div class="vision-carousel-indicators" id="visionCarouselIndicators"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 8: Actualités & Terrain -->
+    <section id="actualite" class="section">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2 class="section-title">Actualités & Terrain</h2>
+                <p class="section-subtitle">La campagne est vivante, suivez-nous en direct</p>
+            </div>
+            
+            <!-- Badge LIVE si en direct -->
+            <div class="live-indicator fade-in" id="liveIndicator" style="display: none;">
+                <span class="badge badge-live pulse">🔴 LIVE</span>
+                <span>Le Président est en direct maintenant</span>
+            </div>
+            
+            <!-- Grille Masonry Social Wall -->
+            <div class="social-wall fade-in">
+                <!-- Carte Vidéo -->
+                <div class="social-card social-card-video">
+                    <div class="social-card-media">
+                        <div class="video-placeholder">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                            </svg>
+                        </div>
+                        <span class="badge badge-live">LIVE</span>
+                    </div>
+                    <div class="social-card-content">
+                        <h4 class="social-card-title">Discours du Président</h4>
+                        <p class="social-card-text">Regardez le discours en direct sur les réalisations du mois.</p>
+                        <div class="social-card-meta">
+                            <span>Il y a 2 heures</span>
+                        </div>
+                    </div>
+                    <div class="social-share-buttons">
+                        <a href="#" class="share-btn share-whatsapp" aria-label="Partager sur WhatsApp">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+                            </svg>
+                            <span>WhatsApp</span>
+                        </a>
+                        <a href="#" class="share-btn share-facebook" aria-label="Partager sur Facebook">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                            </svg>
+                            <span>Facebook</span>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Carte Citation -->
+                <div class="social-card social-card-quote">
+                    <div class="social-card-content">
+                        <div class="quote-icon">"</div>
+                        <blockquote class="social-card-quote-text">
+                            Le changement que nous voulons voir dans le pays commence par chaque citoyen qui s'engage.
+                        </blockquote>
+                        <div class="social-card-author">
+                            <strong>— Nom du Président</strong>
+                        </div>
+                        <div class="social-card-meta">
+                            <span>Il y a 5 heures</span>
+                        </div>
+                    </div>
+                    <div class="social-share-buttons">
+                        <a href="#" class="share-btn share-whatsapp" aria-label="Partager sur WhatsApp">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+                            </svg>
+                            <span>WhatsApp</span>
+                        </a>
+                        <a href="#" class="share-btn share-facebook" aria-label="Partager sur Facebook">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                            </svg>
+                            <span>Facebook</span>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Carte Photo -->
+                <div class="social-card social-card-photo">
+                    <div class="social-card-media">
+                        <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?w=600&h=400&fit=crop&q=80" alt="Photo événement">
+                    </div>
+                    <div class="social-card-content">
+                        <h4 class="social-card-title">Inauguration du Grand Pont</h4>
+                        <p class="social-card-text">Cérémonie d'inauguration en présence de milliers de citoyens.</p>
+                        <div class="social-card-meta">
+                            <span>Il y a 1 jour</span>
+                        </div>
+                    </div>
+                    <div class="social-share-buttons">
+                        <a href="#" class="share-btn share-whatsapp" aria-label="Partager sur WhatsApp">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+                            </svg>
+                            <span>WhatsApp</span>
+                        </a>
+                        <a href="#" class="share-btn share-facebook" aria-label="Partager sur Facebook">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                            </svg>
+                            <span>Facebook</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module Anti-Fake News -->
+            <div class="fakenews-module fade-in" style="margin-top: var(--spacing-xxl);">
+                <div class="section-header">
+                    <h2 class="section-title">Vérification d'Informations</h2>
+                    <p class="section-subtitle">Cliquez sur les cartes pour découvrir la vérité</p>
+                </div>
+                
+                <div class="truth-cards-container">
+                    <div class="truth-card" onclick="this.classList.toggle('flipped')">
+                        <div class="truth-card-inner">
+                            <div class="truth-card-face">
+                                <div class="truth-card-header">
+                                    <span class="truth-badge">Information</span>
+                                </div>
+                                <div class="truth-card-content">
+                                    <h3 class="truth-card-title">Le Président a augmenté les salaires de 50%</h3>
+                                    <p class="truth-card-text">Cette information circule sur les réseaux sociaux. Vérifiez en retournant la carte.</p>
+                                </div>
+                                <div class="truth-card-action">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display: inline-block; vertical-align: middle; margin-right: 4px;">
+                                        <path d="M12 19V5M5 12l7-7 7 7"/>
+                                    </svg>
+                                    Cliquez pour retourner
+                                </div>
+                            </div>
+                            <div class="truth-card-face truth-card-back">
+                                <div class="truth-card-header">
+                                    <span class="truth-badge truth-badge-true">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display: inline-block; vertical-align: middle; margin-right: 4px;">
+                                            <polyline points="20 6 9 17 4 12"></polyline>
+                                        </svg>
+                                        VÉRIFIÉ
+                                    </span>
+                                </div>
+                                <div class="truth-card-content">
+                                    <h3 class="truth-card-title">Information Vraie</h3>
+                                    <p class="truth-card-text">Le décret présidentiel n°2024-001 du 15 janvier 2024 a effectivement augmenté les salaires des fonctionnaires de 50%. Cette mesure a été publiée au Journal Officiel.</p>
+                                    <a href="#" class="truth-link">Voir la source officielle →</a>
+                                </div>
+                                <div class="truth-card-action">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display: inline-block; vertical-align: middle; margin-right: 4px;">
+                                        <path d="M12 19V5M5 12l7-7 7 7"/>
+                                    </svg>
+                                    Cliquez pour retourner
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="truth-card" onclick="this.classList.toggle('flipped')">
+                        <div class="truth-card-inner">
+                            <div class="truth-card-face">
+                                <div class="truth-card-header">
+                                    <span class="truth-badge">Information</span>
+                                </div>
+                                <div class="truth-card-content">
+                                    <h3 class="truth-card-title">Le gouvernement a supprimé les subventions alimentaires</h3>
+                                    <p class="truth-card-text">Cette rumeur se propage rapidement. Vérifiez en retournant la carte.</p>
+                                </div>
+                                <div class="truth-card-action">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display: inline-block; vertical-align: middle; margin-right: 4px;">
+                                        <path d="M12 19V5M5 12l7-7 7 7"/>
+                                    </svg>
+                                    Cliquez pour retourner
+                                </div>
+                            </div>
+                            <div class="truth-card-face truth-card-back">
+                                <div class="truth-card-header">
+                                    <span class="truth-badge truth-badge-false">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display: inline-block; vertical-align: middle; margin-right: 4px;">
+                                            <line x1="18" y1="6" x2="6" y2="18"></line>
+                                            <line x1="6" y1="6" x2="18" y2="18"></line>
+                                        </svg>
+                                        FAUX
+                                    </span>
+                                </div>
+                                <div class="truth-card-content">
+                                    <h3 class="truth-card-title">Information Fausse</h3>
+                                    <p class="truth-card-text">Les subventions alimentaires sont maintenues et même renforcées. Le budget 2024 prévoit une augmentation de 20% des allocations pour les familles nécessiteuses.</p>
+                                    <a href="#" class="truth-link">Voir les documents officiels →</a>
+                                </div>
+                                <div class="truth-card-action">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display: inline-block; vertical-align: middle; margin-right: 4px;">
+                                        <path d="M12 19V5M5 12l7-7 7 7"/>
+                                    </svg>
+                                    Cliquez pour retourner
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="truth-card" onclick="this.classList.toggle('flipped')">
+                        <div class="truth-card-inner">
+                            <div class="truth-card-face">
+                                <div class="truth-card-header">
+                                    <span class="truth-badge">Information</span>
+                                </div>
+                                <div class="truth-card-content">
+                                    <h3 class="truth-card-title">Nouvelle route Brazzaville-Pointe-Noire inaugurée</h3>
+                                    <p class="truth-card-text">Cette annonce fait le buzz. Vérifiez en retournant la carte.</p>
+                                </div>
+                                <div class="truth-card-action">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display: inline-block; vertical-align: middle; margin-right: 4px;">
+                                        <path d="M12 19V5M5 12l7-7 7 7"/>
+                                    </svg>
+                                    Cliquez pour retourner
+                                </div>
+                            </div>
+                            <div class="truth-card-face truth-card-back">
+                                <div class="truth-card-header">
+                                    <span class="truth-badge truth-badge-true">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display: inline-block; vertical-align: middle; margin-right: 4px;">
+                                            <polyline points="20 6 9 17 4 12"></polyline>
+                                        </svg>
+                                        VÉRIFIÉ
+                                    </span>
+                                </div>
+                                <div class="truth-card-content">
+                                    <h3 class="truth-card-title">Information Vraie</h3>
+                                    <p class="truth-card-text">La route nationale N°1 a été inaugurée le 20 février 2024. Les travaux de réhabilitation de 550 km ont été réalisés en 18 mois, améliorant significativement la connectivité entre les deux villes.</p>
+                                    <a href="#" class="truth-link">Voir le reportage officiel →</a>
+                                </div>
+                                <div class="truth-card-action">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display: inline-block; vertical-align: middle; margin-right: 4px;">
+                                        <path d="M12 19V5M5 12l7-7 7 7"/>
+                                    </svg>
+                                    Cliquez pour retourner
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Bouton Voir plus -->
+            <div class="actualite-cta fade-in">
+                <a href="actualites.html" class="btn btn-primary btn-large">Voir plus</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 9: Engagement Citoyen -->
+    <section id="engagement" class="section section-alt">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2 class="section-title">Engagement Citoyen</h2>
+                <p class="section-subtitle">Rejoignez le mouvement, faites partie du changement</p>
+            </div>
+            
+            <div class="engagement-content fade-in">
+                <div class="engagement-options">
+                    <div class="engagement-option-card">
+                        <div class="engagement-option-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="9" cy="7" r="4"></circle>
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                            </svg>
+                </div>
+                        <h3 class="engagement-option-title">S'inscrire comme Volontaire</h3>
+                        <p class="engagement-option-text">Rejoignez notre équipe de bénévoles et participez activement à la campagne sur le terrain.</p>
+                        <a href="#inscription" class="btn btn-primary">Devenir Volontaire</a>
+                </div>
+                    
+                    <div class="engagement-option-card">
+                        <div class="engagement-option-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                </div>
+                        <h3 class="engagement-option-title">Recevoir les Infos de Campagne</h3>
+                        <p class="engagement-option-text">Restez informé des dernières actualités, événements et annonces importantes.</p>
+                        <a href="#inscription" class="btn btn-primary">S'abonner</a>
+            </div>
+            
+                    <div class="engagement-option-card">
+                        <div class="engagement-option-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"></path>
+                                <polyline points="16 6 12 2 8 6"></polyline>
+                                <line x1="12" y1="2" x2="12" y2="15"></line>
+                            </svg>
+                            </div>
+                        <h3 class="engagement-option-title">Partager le Programme</h3>
+                        <p class="engagement-option-text">Aidez-nous à diffuser notre vision et notre programme à travers vos réseaux.</p>
+                        <div class="engagement-share-buttons">
+                            <a href="#" class="btn btn-secondary share-btn">Partager</a>
+                            </div>
+                        </div>
+                        
+                    <div class="engagement-option-card">
+                        <div class="engagement-option-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect>
+                                <line x1="12" y1="18" x2="12.01" y2="18"></line>
+                            </svg>
+                        </div>
+                        <h3 class="engagement-option-title">Installer l'application citoyenne</h3>
+                        <p class="engagement-option-text">Recevez les informations en temps réel, participez aux actions locales et mobilisez votre entourage.</p>
+                        <a href="#" class="btn btn-secondary">Installer</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer - Formulaire d'inscription -->
+    <footer id="inscription" class="footer">
+        <div class="footer-hero">
+            <div class="footer-hero-image">
+                <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=1920&h=600&fit=crop&q=80" alt="Foule avec drapeaux">
+            </div>
+            <div class="footer-hero-overlay"></div>
+            <div class="container">
+                <div class="footer-hero-content fade-in">
+                    <h2 class="footer-hero-title">Rejoignez le mouvement</h2>
+                    <p class="footer-hero-subtitle">Inscrivez-vous comme volontaire ou recevez les informations de campagne</p>
+                    
+                    <!-- Formulaire WhatsApp -->
+                    <form class="whatsapp-form" id="whatsappForm">
+                        <div class="form-group-inline">
+                            <input 
+                                type="tel" 
+                                id="whatsapp" 
+                                name="whatsapp" 
+                                placeholder="Votre numéro WhatsApp"
+                                required
+                                pattern="[0-9+\s]+"
+                            >
+                            <button type="submit" class="btn btn-primary btn-large">S'INSCRIRE</button>
+                        </div>
+                    </form>
+                    
+                    <!-- Compteur de militants -->
+                    <div class="militants-counter">
+                        <div class="counter-number" id="counterNumber">14,300</div>
+                        <div class="counter-label">militants inscrits cette semaine</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Footer bas -->
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-links">
+                    <a href="#candidat">LE CANDIDAT</a>
+                    <a href="#bilan">LE BILAN</a>
+                    <a href="#vision">VISION 2026-2031</a>
+                    <a href="#actualite">ACTUALITÉS</a>
+                    <a href="#engagement">ENGAGEMENT</a>
+                </div>
+                
+                <div class="footer-social">
+                    <h4 class="footer-title">Suivez-nous</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook" class="social-link">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Twitter" class="social-link">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="LinkedIn" class="social-link">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"></path>
+                                <circle cx="4" cy="4" r="2"></circle>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <p class="footer-copyright">&copy; 2024 Campagne. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Chatbot Widget -->
+    <div class="chatbot-widget" id="chatbotWidget">
+        <!-- Chatbot Button -->
+        <button class="chatbot-button" id="chatbotButton" aria-label="Ouvrir le chat">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+            </svg>
+            <span class="chatbot-badge" id="chatbotBadge">1</span>
+        </button>
+        
+        <!-- Chatbot Window -->
+        <div class="chatbot-window" id="chatbotWindow">
+            <div class="chatbot-header">
+                <div class="chatbot-header-info">
+                    <div class="chatbot-avatar">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="12" cy="7" r="4"></circle>
+                        </svg>
+                    </div>
+                    <div class="chatbot-header-text">
+                        <h4 class="chatbot-title">Support</h4>
+                        <span class="chatbot-status">En ligne</span>
+                    </div>
+                </div>
+                <button class="chatbot-close" id="chatbotClose" aria-label="Fermer le chat">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+            
+            <div class="chatbot-messages" id="chatbotMessages">
+                <div class="chatbot-message chatbot-message-bot">
+                    <div class="chatbot-message-content">
+                        <p>Bonjour ! 👋 Comment puis-je vous aider aujourd'hui ?</p>
+                    </div>
+                    <div class="chatbot-message-time">Maintenant</div>
+                </div>
+            </div>
+            
+            <div class="chatbot-quick-replies" id="chatbotQuickReplies">
+                <button class="quick-reply-btn" data-reply="Je veux en savoir plus sur les réalisations">Réalisations</button>
+                <button class="quick-reply-btn" data-reply="Comment m'inscrire ?">Inscription</button>
+                <button class="quick-reply-btn" data-reply="Vérifier une information">Vérification</button>
+            </div>
+            
+            <div class="chatbot-input-container">
+                <form class="chatbot-form" id="chatbotForm">
+                    <input 
+                        type="text" 
+                        id="chatbotInput" 
+                        class="chatbot-input" 
+                        placeholder="Tapez votre message..."
+                        autocomplete="off"
+                    >
+                    <button type="submit" class="chatbot-send" aria-label="Envoyer">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="22" y1="2" x2="11" y2="13"></line>
+                            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                        </svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- D3.js -->
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+</body>
+</html>
